@@ -70,7 +70,7 @@ legend {
   font-weight: 700;
 }
 
-input[type="email"] {
+.field input {
   width: 100%;
   height: 54px;
   padding: 0 16px;
@@ -82,7 +82,7 @@ input[type="email"] {
   font: inherit;
 }
 
-input[type="email"]:focus {
+.field input:focus {
   border-color: #4ade80;
   box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.12);
 }
@@ -182,6 +182,40 @@ button:disabled {
   font-weight: 800;
   text-decoration: none;
   background: rgba(255, 255, 255, 0.06);
+}
+
+.template-box {
+  display: grid;
+  gap: 12px;
+  margin: 22px 0;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.template-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: #e2e8f0;
+}
+
+.template-head button {
+  width: auto;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.template-box pre {
+  overflow-x: auto;
+  margin: 0;
+  white-space: pre-wrap;
+  color: #cbd5e1;
+  font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 @media (max-width: 520px) {

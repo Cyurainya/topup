@@ -6,7 +6,7 @@ form.addEventListener("submit", async (event) => {
   event.preventDefault();
 
   const formData = new FormData(form);
-  const email = String(formData.get("email") || "").trim();
+  const account = String(formData.get("account") || "").trim();
   const amount = Number(formData.get("amount"));
 
   button.disabled = true;
@@ -18,7 +18,7 @@ form.addEventListener("submit", async (event) => {
     const response = await fetch("/api/create-order", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email, amount })
+      body: JSON.stringify({ account, amount })
     });
 
     const data = await response.json();

@@ -3,17 +3,31 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Payment Submitted</title>
+    <title>Tamgur Payment Submitted</title>
     <link rel="stylesheet" href="/styles.css">
   </head>
   <body>
     <main class="shell">
       <section class="card">
-        <div class="eyebrow">Manual review</div>
+        <div class="eyebrow">Tamgur manual review</div>
         <h1>Payment submitted</h1>
-        <p class="intro">Thanks. Your GMPay payment will be reviewed manually by an admin before NewAPI credit is added. Please keep the payment order page or transaction hash for support.</p>
+        <p class="intro">Thanks. After payment, please contact <a href="mailto:tamgurcyu@gmail.com">tamgurcyu@gmail.com</a>. An admin will manually review your GMPay payment before Tamgur credit is added.</p>
+        <div class="template-box">
+          <div class="template-head">
+            <strong>Support message template</strong>
+            <button id="copy-template" type="button">Copy</button>
+          </div>
+          <pre id="support-template">Tamgur account: 
+Top-up amount:  USDT
+GMPay order ID: 
+Payment transaction/hash: 
+Payment screenshot: attached
+
+Please help review this payment and add Tamgur credit.</pre>
+        </div>
         <a class="home-link" href="/">Create another top-up</a>
       </section>
     </main>
+    <script src="/pending.js" defer></script>
   </body>
 </html>

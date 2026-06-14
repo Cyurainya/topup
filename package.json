@@ -2,14 +2,13 @@
   "name": "utopup",
   "version": "0.1.0",
   "private": true,
-  "description": "NewAPI USDT top-up page backed by GMPay.",
-  "type": "module",
+  "description": "Tamgur USDT top-up page backed by GMPay.",
   "scripts": {
-    "dev": "node --watch server.js",
+    "dev": "node server.js",
     "start": "node server.js"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=12.0.0"
   },
   "dependencies": {
     "dotenv": "^16.4.7",
